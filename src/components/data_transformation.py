@@ -84,7 +84,7 @@ class DataTransformation:
             ]
 
             test_arr=np.c_[
-            input_feature_test_arr,np.array(input_features_test_df)
+            input_feature_test_arr,np.array(target_feature_test_df)
             ]
 
             logging.info("saced preprocessing obj")
@@ -96,7 +96,7 @@ class DataTransformation:
 
             return(
 
-                 train_arr,
+                train_arr,
                 test_arr,
                 self.data_transformation_config.preprocessor_obj_file_path,
             )
